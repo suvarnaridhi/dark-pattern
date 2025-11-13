@@ -1,0 +1,26 @@
+# Ignore model files
+*.bin
+*.pt
+*.zip
+*.tar.gz
+*.json
+*.safetensors
+*.txt
+!requirements.txt
+model/darkpattern_bert_model/
+
+# Ignore dataset
+data/*.xlsx
+data/*.csv
+!data/dataset_sample.csv
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore environment files
+env/
+.venv/
+
+# Ignore Colab
+*.ipynb_checkpoints/
